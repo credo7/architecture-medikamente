@@ -1,0 +1,198 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="C4-Container-Privacy-Architecture" id="c4-container-diagram">
+    <mxGraphModel dx="4044" dy="1658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Model: Container Diagram - Privacy by Design Internal Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="500" y="20" width="800" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Внутренняя архитектура системы «Медикаменте» с компонентами Privacy by Design" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=2;fontColor=#666666" parent="1" vertex="1">
+          <mxGeometry x="500" y="60" width="800" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="system-boundary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1565C0;strokeWidth=3;dashed=1;dashPattern=10 5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="120" width="1600" height="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="system-label" value="Медикаменте Privacy-First Healthcare Platform [Software System]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#1565C0;fontStyle=1;fontSize=16" parent="1" vertex="1">
+          <mxGeometry x="240" y="140" width="500" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-layer-boundary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#4CAF50;strokeWidth=2;dashed=1;dashPattern=5 5;" parent="1" vertex="1">
+          <mxGeometry x="150" y="180" width="1500" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-layer-label" value="PRIVACY BY DESIGN LAYER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#4CAF50;fontStyle=1;fontSize=14" parent="1" vertex="1">
+          <mxGeometry x="170" y="190" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-mgmt-center" value="Privacy Management&lt;br&gt;Center&lt;br&gt;&lt;br&gt;[Container: Java Spring Boot]&lt;br&gt;&lt;br&gt;Централизованное управление&lt;br&gt;приватностью, согласиями,&lt;br&gt;правами субъектов данных&lt;br&gt;и политиками обработки." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="560" y="220" width="150" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="data-minimization" value="Data Minimization&lt;br&gt;Engine&lt;br&gt;&lt;br&gt;[Container: Python ML]&lt;br&gt;&lt;br&gt;Автоматическая минимизация&lt;br&gt;данных, управление&lt;br&gt;жизненным циклом&lt;br&gt;и retention policies." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="380" y="220" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="consent-engine" value="Consent &amp; Authorization&lt;br&gt;Engine&lt;br&gt;&lt;br&gt;[Container: Node.js]&lt;br&gt;&lt;br&gt;Управление гранулированными&lt;br&gt;согласиями, динамическая&lt;br&gt;авторизация и&lt;br&gt;ABAC решения." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="180" y="220" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lineage-tracker" value="Data Lineage &amp;&lt;br&gt;Provenance Tracker&lt;br&gt;&lt;br&gt;[Container: Graph DB]&lt;br&gt;&lt;br&gt;Отслеживание происхождения&lt;br&gt;и движения данных,&lt;br&gt;impact analysis&lt;br&gt;и compliance tracking." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="740" y="220" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-analytics" value="Privacy-Preserving&lt;br&gt;Analytics Platform&lt;br&gt;&lt;br&gt;[Container: Python/Spark]&lt;br&gt;&lt;br&gt;Дифференциальная приватность,&lt;br&gt;синтетические данные,&lt;br&gt;federated learning&lt;br&gt;и homomorphic encryption." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="220" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="erasure-engine" value="Right to Erasure&lt;br&gt;Engine&lt;br&gt;&lt;br&gt;[Container: Go]&lt;br&gt;&lt;br&gt;Автоматическое исполнение&lt;br&gt;права на забвение,&lt;br&gt;криптографическое удаление&lt;br&gt;и distributed erasure." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="220" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pia-engine" value="Privacy Impact&lt;br&gt;Assessment Engine&lt;br&gt;&lt;br&gt;[Container: Python AI/ML]&lt;br&gt;&lt;br&gt;Автоматическая оценка&lt;br&gt;влияния на приватность,&lt;br&gt;risk assessment&lt;br&gt;и compliance validation." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="220" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="transparency-dashboard" value="Privacy Transparency&lt;br&gt;Dashboard&lt;br&gt;&lt;br&gt;[Container: React.js]&lt;br&gt;&lt;br&gt;Пользовательский интерфейс&lt;br&gt;для управления приватностью,&lt;br&gt;просмотра данных&lt;br&gt;и настройки согласий." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="220" width="150" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="app-layer-boundary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF8F00;strokeWidth=2;dashed=1;dashPattern=5 5;" parent="1" vertex="1">
+          <mxGeometry x="150" y="420" width="1500" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="app-layer-label" value="APPLICATION LAYER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF8F00;fontStyle=1;fontSize=14" parent="1" vertex="1">
+          <mxGeometry x="320" y="430" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="web-portal" value="Patient Web Portal&lt;br&gt;&lt;br&gt;[Container: React.js]&lt;br&gt;&lt;br&gt;Веб-портал для пациентов&lt;br&gt;с Privacy-First UI/UX.&lt;br&gt;Полный контроль над&lt;br&gt;персональными данными." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="560" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile-backend" value="Mobile App Backend&lt;br&gt;&lt;br&gt;[Container: Node.js]&lt;br&gt;&lt;br&gt;API для мобильного&lt;br&gt;приложения с end-to-end&lt;br&gt;шифрованием и&lt;br&gt;privacy controls." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="380" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="medical-records" value="Medical Records&lt;br&gt;Management&lt;br&gt;&lt;br&gt;[Container: Java Spring]&lt;br&gt;&lt;br&gt;Управление медицинскими&lt;br&gt;картами с автоматической&lt;br&gt;классификацией и&lt;br&gt;privacy controls." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="195" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="appointment-system" value="Appointment &amp;&lt;br&gt;Scheduling System&lt;br&gt;&lt;br&gt;[Container: Python Django]&lt;br&gt;&lt;br&gt;Система записи с&lt;br&gt;минимизацией данных&lt;br&gt;и consent-aware&lt;br&gt;scheduling." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="740" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="billing-system" value="Privacy-Aware&lt;br&gt;Billing System&lt;br&gt;&lt;br&gt;[Container: Java Spring]&lt;br&gt;&lt;br&gt;Финансовые операции&lt;br&gt;с минимизацией ПДн&lt;br&gt;и secure payment&lt;br&gt;processing." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics-dashboard" value="Medical Analytics&lt;br&gt;Dashboard&lt;br&gt;&lt;br&gt;[Container: React.js + D3.js]&lt;br&gt;&lt;br&gt;Аналитические панели&lt;br&gt;для медперсонала с&lt;br&gt;privacy-preserving&lt;br&gt;visualizations." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="api-gateway" value="Privacy-First&lt;br&gt;API Gateway&lt;br&gt;&lt;br&gt;[Container: Kong + Plugins]&lt;br&gt;&lt;br&gt;API Gateway с встроенными&lt;br&gt;privacy controls,&lt;br&gt;data minimization&lt;br&gt;и consent validation." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="admin-portal" value="Privacy Admin&lt;br&gt;Portal&lt;br&gt;&lt;br&gt;[Container: Vue.js]&lt;br&gt;&lt;br&gt;Административная панель&lt;br&gt;для управления&lt;br&gt;privacy policies&lt;br&gt;и compliance monitoring." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="460" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="data-layer-boundary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#8E24AA;strokeWidth=2;dashed=1;dashPattern=5 5;" parent="1" vertex="1">
+          <mxGeometry x="150" y="660" width="1500" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="data-layer-label" value="PRIVACY-PROTECTED DATA LAYER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#8E24AA;fontStyle=1;fontSize=14" parent="1" vertex="1">
+          <mxGeometry x="310" y="670" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="encrypted-medical-db" value="Encrypted Medical&lt;br&gt;Database&lt;br&gt;&lt;br&gt;[Container: PostgreSQL]&lt;br&gt;&lt;br&gt;Зашифрованные медицинские&lt;br&gt;данные с автоматическим&lt;br&gt;тегированием и&lt;br&gt;access controls." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="700" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="anonymized-store" value="Anonymized&lt;br&gt;Analytics Store&lt;br&gt;&lt;br&gt;[Container: ClickHouse]&lt;br&gt;&lt;br&gt;Обезличенные данные&lt;br&gt;для аналитики с&lt;br&gt;differential privacy&lt;br&gt;гарантиями." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="consent-db" value="Consent &amp; Preferences&lt;br&gt;Database&lt;br&gt;&lt;br&gt;[Container: MongoDB]&lt;br&gt;&lt;br&gt;Хранилище согласий,&lt;br&gt;предпочтений приватности&lt;br&gt;и пользовательских&lt;br&gt;настроек." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="560" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="audit-logs" value="Immutable&lt;br&gt;Audit Logs&lt;br&gt;&lt;br&gt;[Container: Elasticsearch]&lt;br&gt;&lt;br&gt;Неизменяемые логи&lt;br&gt;всех операций с ПДн&lt;br&gt;для compliance&lt;br&gt;и forensics." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="740" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="synthetic-store" value="Synthetic Data&lt;br&gt;Repository&lt;br&gt;&lt;br&gt;[Container: MinIO]&lt;br&gt;&lt;br&gt;Синтетические датасеты&lt;br&gt;для тестирования&lt;br&gt;и внешних&lt;br&gt;интеграций." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lineage-graph" value="Data Lineage&lt;br&gt;Graph Database&lt;br&gt;&lt;br&gt;[Container: Neo4j]&lt;br&gt;&lt;br&gt;Граф связей данных&lt;br&gt;для tracking происхождения&lt;br&gt;и impact analysis&lt;br&gt;изменений." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="380" y="700" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="key-management" value="Hardware Security&lt;br&gt;Module (HSM)&lt;br&gt;&lt;br&gt;[Container: HSM]&lt;br&gt;&lt;br&gt;Аппаратное управление&lt;br&gt;криптографическими ключами&lt;br&gt;для шифрования&lt;br&gt;и цифровых подписей." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="700" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="backup-recovery" value="Privacy-Aware&lt;br&gt;Backup System&lt;br&gt;&lt;br&gt;[Container: Velero + Encryption]&lt;br&gt;&lt;br&gt;Зашифрованные резервные&lt;br&gt;копии с возможностью&lt;br&gt;selective recovery&lt;br&gt;и crypto-shredding." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E24AA;fontColor=#4A148C;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="700" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-layer-boundary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF5722;strokeWidth=2;dashed=1;dashPattern=5 5;" parent="1" vertex="1">
+          <mxGeometry x="150" y="900" width="1500" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-layer-label" value="SECURE INFRASTRUCTURE LAYER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FF5722;fontStyle=1;fontSize=14" parent="1" vertex="1">
+          <mxGeometry x="170" y="910" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s-cluster" value="Kubernetes Cluster&lt;br&gt;with Pod Security&lt;br&gt;&lt;br&gt;[Container: K8s + Security]&lt;br&gt;&lt;br&gt;Контейнерная платформа&lt;br&gt;с Network Policies,&lt;br&gt;RBAC и Pod&lt;br&gt;Security Standards." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="service-mesh" value="Service Mesh&lt;br&gt;(Istio)&lt;br&gt;&lt;br&gt;[Container: Istio]&lt;br&gt;&lt;br&gt;mTLS между сервисами,&lt;br&gt;traffic encryption,&lt;br&gt;observability и&lt;br&gt;policy enforcement." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="380" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="network-security" value="Network Security&lt;br&gt;Stack&lt;br&gt;&lt;br&gt;[Container: WAF + IDS]&lt;br&gt;&lt;br&gt;Web Application Firewall,&lt;br&gt;Intrusion Detection,&lt;br&gt;DDoS protection&lt;br&gt;и traffic analysis." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="560" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoring-stack" value="Privacy-Aware&lt;br&gt;Monitoring&lt;br&gt;&lt;br&gt;[Container: Prometheus + Grafana]&lt;br&gt;&lt;br&gt;Мониторинг системы&lt;br&gt;без сбора ПДн,&lt;br&gt;privacy metrics&lt;br&gt;и alerting." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="740" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="identity-mgmt" value="Identity &amp; Access&lt;br&gt;Management&lt;br&gt;&lt;br&gt;[Container: Keycloak]&lt;br&gt;&lt;br&gt;Централизованная&lt;br&gt;аутентификация,&lt;br&gt;OIDC/SAML&lt;br&gt;и RBAC/ABAC." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="secret-mgmt" value="Secret Management&lt;br&gt;&lt;br&gt;[Container: HashiCorp Vault]&lt;br&gt;&lt;br&gt;Безопасное хранение&lt;br&gt;секретов, ключей&lt;br&gt;и сертификатов&lt;br&gt;с rotation policies." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cicd-pipeline" value="Privacy-Aware&lt;br&gt;CI/CD Pipeline&lt;br&gt;&lt;br&gt;[Container: GitLab CI]&lt;br&gt;&lt;br&gt;DevSecOps пайплайн&lt;br&gt;с privacy testing,&lt;br&gt;security scanning&lt;br&gt;и compliance checks." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="backup-infra" value="Disaster Recovery&lt;br&gt;Infrastructure&lt;br&gt;&lt;br&gt;[Container: Multi-Region]&lt;br&gt;&lt;br&gt;Географически&lt;br&gt;распределенная&lt;br&gt;инфраструктура&lt;br&gt;с RTO/RPO гарантиями." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#FF5722;fontColor=#D84315;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="940" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-patient" value="Пациент&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1790" y="250" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-doctor" value="Врач&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="495" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-to-app-1" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#4CAF50;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="privacy-mgmt-center" target="web-portal" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="275" y="360" as="sourcePoint" />
+            <mxPoint x="275" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="privacy-to-app-2" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#4CAF50;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.604;exitY=0.994;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="consent-engine" target="medical-records" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="635" y="360" as="sourcePoint" />
+            <mxPoint x="635" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="privacy-to-app-3" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#4CAF50;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="privacy-analytics" target="analytics-dashboard" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="995" y="360" as="sourcePoint" />
+            <mxPoint x="1175" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-to-data-1" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#FF8F00;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="medical-records" target="encrypted-medical-db" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="635" y="600" as="sourcePoint" />
+            <mxPoint x="275" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-to-data-2" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#FF8F00;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="web-portal" target="consent-db" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="275" y="600" as="sourcePoint" />
+            <mxPoint x="635" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-to-data-3" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#FF8F00;strokeWidth=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="analytics-dashboard" target="anonymized-store" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1175" y="600" as="sourcePoint" />
+            <mxPoint x="455" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patient-to-portal" value="HTTPS + Privacy Controls" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=9;fontColor=#1976D2" parent="1" source="ext-patient" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="245" as="sourcePoint" />
+            <mxPoint x="1610" y="275" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctor-to-records" value="Role-based Access + Audit" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=9;fontColor=#1976D2" parent="1" source="ext-doctor" target="medical-records" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="325" as="sourcePoint" />
+            <mxPoint x="540" y="520" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
