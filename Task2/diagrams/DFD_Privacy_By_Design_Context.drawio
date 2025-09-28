@@ -1,0 +1,187 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="C4-Context-Privacy-by-Design" id="c4-context-diagram">
+    <mxGraphModel dx="2468" dy="1824" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Model: Context Diagram - Медикаменте Privacy by Design Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="600" y="20" width="600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Целевая архитектура с интегрированными принципами Privacy by Design" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=2;fontColor=#666666" parent="1" vertex="1">
+          <mxGeometry x="600" y="60" width="600" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="medikamente-system" value="Медикаменте&lt;br&gt;Privacy-First&lt;br&gt;Healthcare Platform&lt;br&gt;&lt;br&gt;[Software System]&lt;br&gt;&lt;br&gt;Платформа медицинских услуг&lt;br&gt;с встроенными принципами&lt;br&gt;Privacy by Design.&lt;br&gt;Обеспечивает полный контроль&lt;br&gt;пациентов над их данными&lt;br&gt;и автоматизированную&lt;br&gt;защиту приватности." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565C0;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="750" y="400" width="300" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" value="Пациент&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Пользователь медицинских&lt;br&gt;услуг. Имеет полный&lt;br&gt;контроль над своими&lt;br&gt;персональными и&lt;br&gt;медицинскими данными.&lt;br&gt;Может управлять&lt;br&gt;согласиями и правами." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="150" width="180" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" value="Врач&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Медицинский специалист.&lt;br&gt;Имеет доступ к данным&lt;br&gt;пациентов только при&lt;br&gt;наличии согласия и&lt;br&gt;медицинской необходимости.&lt;br&gt;Работает с&lt;br&gt;минимизированными данными." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="150" width="180" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="medical-staff" value="Медицинский&lt;br&gt;персонал&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Медсестры, администраторы,&lt;br&gt;лаборанты. Имеют&lt;br&gt;ролевой доступ к данным&lt;br&gt;в соответствии с&lt;br&gt;принципом минимальных&lt;br&gt;привилегий." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1430" y="460" width="180" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="data-controller" value="Контроллер данных&lt;br&gt;(Руководство)&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Определяет цели и способы&lt;br&gt;обработки ПДн.&lt;br&gt;Отвечает за соблюдение&lt;br&gt;принципов Privacy by Design&lt;br&gt;и требований&lt;br&gt;законодательства." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1420" y="680" width="180" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="data-subject-representative" value="Представитель&lt;br&gt;субъекта данных&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Законный представитель&lt;br&gt;пациента (родитель,&lt;br&gt;опекун). Может&lt;br&gt;управлять правами&lt;br&gt;и согласиями от&lt;br&gt;имени субъекта." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="90" y="350" width="180" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="regulator" value="Регулятор&lt;br&gt;(Роскомнадзор)&lt;br&gt;&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Контролирует соблюдение&lt;br&gt;требований 152-ФЗ.&lt;br&gt;Имеет доступ к отчетам&lt;br&gt;о соответствии и&lt;br&gt;аудиторским данным&lt;br&gt;в обезличенном виде." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="90" y="750" width="180" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-api" value="Партнерская&lt;br&gt;лаборатория&lt;br&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;Внешняя система&lt;br&gt;лабораторных анализов.&lt;br&gt;Получает только&lt;br&gt;обезличенные данные&lt;br&gt;через Privacy-Preserving&lt;br&gt;API с минимизацией&lt;br&gt;передаваемой информации." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E24AA;strokeColor=#4A148C;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="440" y="850" width="180" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="insurance-system" value="Страховая&lt;br&gt;система&lt;br&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;Система медицинского&lt;br&gt;страхования. Получает&lt;br&gt;только необходимые&lt;br&gt;данные для обработки&lt;br&gt;страховых случаев&lt;br&gt;с согласия пациента." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E24AA;strokeColor=#4A148C;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="810" y="850" width="180" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="health-registry" value="Государственный&lt;br&gt;реестр здоровья&lt;br&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;Федеральная система&lt;br&gt;учета медицинских&lt;br&gt;данных. Получает&lt;br&gt;агрегированную&lt;br&gt;статистику без&lt;br&gt;персональных данных." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E24AA;strokeColor=#4A148C;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="850" width="180" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics-platform" value="Внешняя&lt;br&gt;аналитическая&lt;br&gt;платформа&lt;br&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;Платформа для&lt;br&gt;медицинской аналитики&lt;br&gt;и исследований.&lt;br&gt;Работает исключительно&lt;br&gt;с синтетическими&lt;br&gt;и обезличенными данными." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E24AA;strokeColor=#4A148C;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="90" y="540" width="180" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile-app" value="Мобильное&lt;br&gt;приложение&lt;br&gt;&lt;br&gt;[Software System]&lt;br&gt;&lt;br&gt;Приложение для&lt;br&gt;пациентов с полным&lt;br&gt;контролем приватности.&lt;br&gt;Позволяет управлять&lt;br&gt;согласиями, настройками&lt;br&gt;и правами на данные." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8F00;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="870" y="120" width="180" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-system" value="Взаимодействует для получения&lt;br&gt;медицинских услуг&lt;br&gt;&lt;br&gt;• Полный контроль над данными&lt;br&gt;• Гранулированные согласия&lt;br&gt;• Прозрачность обработки&lt;br&gt;• Права доступа и удаления" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=0;entryY=0.3;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;fontSize=10;fontColor=#1976D2;labelBackgroundColor=#FFFFFF" parent="1" source="patient" target="medikamente-system" edge="1">
+          <mxGeometry x="0.0486" y="15" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="220" as="sourcePoint" />
+            <mxPoint x="730" y="460" as="targetPoint" />
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="patient-mobile" value="Управляет приватностью&lt;br&gt;через мобильное приложение&lt;br&gt;&lt;br&gt;• Self-service портал&lt;br&gt;• Управление согласиями&lt;br&gt;• Настройки приватности&lt;br&gt;• История обработки данных" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#FF8F00;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;fontColor=#FF8F00;labelBackgroundColor=#FFFFFF;" parent="1" target="mobile-app" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="382" y="200" as="sourcePoint" />
+            <mxPoint x="1050" y="480" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="doctor-system" value="Доступ к медицинским данным&lt;br&gt;с соблюдением приватности&lt;br&gt;&lt;br&gt;• Принцип минимальных данных&lt;br&gt;• Контекстный доступ&lt;br&gt;• Audit trail всех действий&lt;br&gt;• Время-ограниченный доступ" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=1;entryY=0.3;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#1976D2;labelBackgroundColor=#FFFFFF" parent="1" source="doctor" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1400" y="220" as="sourcePoint" />
+            <mxPoint x="1070" y="460" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="staff-system" value="Ролевой доступ к данным&lt;br&gt;&lt;br&gt;• RBAC с Privacy controls&lt;br&gt;• Доступ только к необходимым данным&lt;br&gt;• Автоматическое логирование&lt;br&gt;• Контроль по времени и контексту" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#1976D2;labelBackgroundColor=#FFFFFF" parent="1" source="medical-staff" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1400" y="420" as="sourcePoint" />
+            <mxPoint x="1070" y="500" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="controller-system" value="Управление политиками&lt;br&gt;приватности&lt;br&gt;&lt;br&gt;• Настройка Privacy policies&lt;br&gt;• Мониторинг соответствия&lt;br&gt;• Privacy Impact Assessment&lt;br&gt;• Управление инцидентами" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=1;entryY=0.7;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#1976D2;labelBackgroundColor=#FFFFFF" parent="1" source="data-controller" target="medikamente-system" edge="1">
+          <mxGeometry x="-0.2188" y="-9" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1400" y="620" as="sourcePoint" />
+            <mxPoint x="1070" y="540" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="representative-system" value="Управление правами&lt;br&gt;от имени субъекта&lt;br&gt;&lt;br&gt;• Proxy-доступ к управлению&lt;br&gt;• Согласия от имени пациента&lt;br&gt;• Контроль обработки данных&lt;br&gt;• Исполнение прав субъекта" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#1976D2;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#1976D2;labelBackgroundColor=#FFFFFF" parent="1" source="data-subject-representative" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="420" as="sourcePoint" />
+            <mxPoint x="730" y="500" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="regulator-system" value="Получает отчеты о соответствии&lt;br&gt;&lt;br&gt;• Compliance reports&lt;br&gt;• Обезличенная статистика&lt;br&gt;• Аудиторские данные&lt;br&gt;• Отчеты об инцидентах" style="endArrow=classic;html=1;strokeColor=#8E24AA;strokeWidth=2;entryX=0;entryY=0.7;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#8E24AA;labelBackgroundColor=#FFFFFF" parent="1" source="regulator" target="medikamente-system" edge="1">
+          <mxGeometry x="-0.4" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="620" as="sourcePoint" />
+            <mxPoint x="730" y="540" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab-system" value="Privacy-Preserving&lt;br&gt;API интеграция&lt;br&gt;&lt;br&gt;• Только псевдонимизированные данные&lt;br&gt;• Минимизация передаваемых данных&lt;br&gt;• mTLS шифрование&lt;br&gt;• Audit всех API вызовов" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#8E24AA;strokeWidth=2;entryX=0.3;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=10;fontColor=#8E24AA;labelBackgroundColor=#FFFFFF" parent="1" source="lab-api" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="730" as="sourcePoint" />
+            <mxPoint x="840" y="620" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="insurance-system-rel" value="Передача минимальных&lt;br&gt;данных для страхования&lt;br&gt;&lt;br&gt;• Согласие пациента обязательно&lt;br&gt;• Цель-ограниченная передача&lt;br&gt;• Шифрование при передаче&lt;br&gt;• Контрактные гарантии приватности" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#8E24AA;strokeWidth=2;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=10;fontColor=#8E24AA;labelBackgroundColor=#FFFFFF" parent="1" source="insurance-system" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="900" y="730" as="sourcePoint" />
+            <mxPoint x="900" y="620" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="registry-system" value="Агрегированная статистика&lt;br&gt;для государственного учета&lt;br&gt;&lt;br&gt;• Только обезличенные данные&lt;br&gt;• Дифференциальная приватность&lt;br&gt;• Статистические агрегаты&lt;br&gt;• Нет индивидуальной информации" style="endArrow=classic;html=1;strokeColor=#8E24AA;strokeWidth=2;entryX=0.7;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=10;fontColor=#8E24AA;labelBackgroundColor=#FFFFFF" parent="1" source="health-registry" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1510" y="730" as="sourcePoint" />
+            <mxPoint x="960" y="620" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="analytics-system" value="Получает синтетические&lt;br&gt;данные для исследований&lt;br&gt;&lt;br&gt;• Синтетические датасеты&lt;br&gt;• Federated Learning модели&lt;br&gt;• Дифференциально приватная аналитика&lt;br&gt;• Нулевой риск реидентификации" style="endArrow=classic;html=1;strokeColor=#8E24AA;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=10;fontColor=#8E24AA;labelBackgroundColor=#FFFFFF" parent="1" source="analytics-platform" target="medikamente-system" edge="1">
+          <mxGeometry x="-0.1872" y="-18" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="480" as="sourcePoint" />
+            <mxPoint x="730" y="500" as="targetPoint" />
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mobile-system" value="Privacy-First&lt;br&gt;мобильное взаимодействие&lt;br&gt;&lt;br&gt;• End-to-end шифрование&lt;br&gt;• Локальная обработка данных&lt;br&gt;• Минимальная передача на сервер&lt;br&gt;• Пользовательский контроль приватности" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#FF8F00;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.433;exitY=0.994;exitDx=0;exitDy=0;fontSize=10;fontColor=#FF8F00;labelBackgroundColor=#FFFFFF;exitPerimeter=0;" parent="1" source="mobile-app" target="medikamente-system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1050" y="480" as="sourcePoint" />
+            <mxPoint x="1070" y="500" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="privacy-components" value="КЛЮЧЕВЫЕ КОМПОНЕНТЫ PRIVACY BY DESIGN:&lt;br&gt;&lt;br&gt;🔐 Privacy Management Center - Централизованное управление приватностью&lt;br&gt;📊 Privacy-Preserving Analytics - Аналитика с сохранением приватности&lt;br&gt;🎯 Data Minimization Engine - Автоматическая минимизация данных&lt;br&gt;✋ Consent &amp;amp; Authorization Engine - Управление согласиями и авторизацией&lt;br&gt;🗂️ Data Lineage &amp;amp; Provenance Tracker - Отслеживание происхождения данных&lt;br&gt;🗑️ Right to Erasure Engine - Автоматическое исполнение права на забвение&lt;br&gt;👁️ Privacy Transparency Dashboard - Dashboard прозрачности приватности&lt;br&gt;🛡️ Privacy Impact Assessment Engine - Автоматическая оценка влияния на приватность" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E8;strokeColor=#4CAF50;fontColor=#2E7D32;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1070" width="800" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-principles" value="7 ПРИНЦИПОВ PRIVACY BY DESIGN:&lt;br&gt;&lt;br&gt;1️⃣ Проактивная защита - Предотвращение рисков до их возникновения&lt;br&gt;2️⃣ Защита по умолчанию - Максимальная приватность без действий пользователя&lt;br&gt;3️⃣ Встроенная защита - Privacy интегрирован в архитектуру системы&lt;br&gt;4️⃣ Полная функциональность - Все цели достигаются без компрометации приватности&lt;br&gt;5️⃣ Сквозная безопасность - Защита данных на всем жизненном цикле&lt;br&gt;6️⃣ Видимость и прозрачность - Все участники понимают процессы обработки&lt;br&gt;7️⃣ Уважение к приватности - Интересы пользователя превыше всего" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF8F00;fontColor=#E65100;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="900" y="1070" width="700" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="ЛЕГЕНДА C4 MODEL:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="100" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-person" value="Person" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor=#1B5E20;fontColor=#FFFFFF;fontSize=10;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="250" y="105" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-software" value="Software System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565C0;strokeColor=#0D47A1;fontColor=#FFFFFF;fontSize=10;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="350" y="105" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-external" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E24AA;strokeColor=#4A148C;fontColor=#FFFFFF;fontSize=10;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="470" y="105" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-mobile" value="Mobile System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8F00;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=10;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="590" y="105" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="compliance-standards" value="СООТВЕТСТВИЕ СТАНДАРТАМ И РЕГУЛЯЦИЯМ:&lt;br&gt;&lt;br&gt;🇷🇺 152-ФЗ &quot;О персональных данных&quot; - Полное соответствие российскому законодательству&lt;br&gt;🇷🇺 323-ФЗ &quot;Об охране здоровья граждан&quot; - Защита врачебной тайны&lt;br&gt;🇪🇺 GDPR принципы - Privacy by Design как основа архитектуры&lt;br&gt;🔒 ISO 27001 - Система управления информационной безопасностью&lt;br&gt;🏥 ISO 27799 - Информационная безопасность в здравоохранении&lt;br&gt;📋 Privacy Impact Assessment - Автоматизированная оценка влияния на приватность&lt;br&gt;🎯 Data Protection by Design and by Default - Встроенная защита данных" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#AD1457;fontColor=#AD1457;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=7;" parent="1" vertex="1">
+          <mxGeometry x="1650" y="400" width="450" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="technical-architecture" value="ТЕХНИЧЕСКАЯ АРХИТЕКТУРА:&lt;br&gt;&lt;br&gt;🔐 End-to-End Encryption - AES-256-GCM шифрование на всех уровнях&lt;br&gt;🏷️ Automated Data Tagging - ML-классификация и тегирование данных&lt;br&gt;🎭 Differential Privacy - Математические гарантии приватности (ε-δ)&lt;br&gt;🤖 Federated Learning - Машинное обучение без централизации данных&lt;br&gt;🔄 Synthetic Data Generation - Создание приватных датасетов для аналитики&lt;br&gt;🛡️ Homomorphic Encryption - Вычисления на зашифрованных данных&lt;br&gt;🔍 Zero-Knowledge Proofs - Доказательства без раскрытия информации&lt;br&gt;📊 Privacy Budget Management - Управление бюджетом приватности" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="1650" y="600" width="450" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="business-benefits" value="БИЗНЕС-ПРЕИМУЩЕСТВА:&lt;br&gt;&lt;br&gt;💰 Предотвращение штрафов - до 75 млн руб. за нарушение 152-ФЗ&lt;br&gt;🤝 Повышение доверия клиентов - прозрачность и контроль над данными&lt;br&gt;🚀 Готовность к масштабированию - архитектура поддерживает 5x рост&lt;br&gt;🌐 Международная экспансия - соответствие GDPR для работы в ЕС&lt;br&gt;🔬 Инновационные возможности - безопасная аналитика и AI/ML&lt;br&gt;🎯 Конкурентные преимущества - первые на рынке с Privacy by Design&lt;br&gt;📈 Новые бизнес-модели - монетизация обезличенных данных&lt;br&gt;⚡ Автоматизация compliance - снижение операционных затрат" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#8BC34A;fontColor=#33691E;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="1650" y="800" width="450" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="data-flow-types" value="ТИПЫ ПОТОКОВ ДАННЫХ:&lt;br&gt;&lt;br&gt;🔵 Двунаправленные потоки - Интерактивное взаимодействие с контролем приватности&lt;br&gt;🟣 Исходящие потоки - Передача обезличенных/минимизированных данных&lt;br&gt;🟠 Мобильные потоки - End-to-end зашифрованное взаимодействие&lt;br&gt;&lt;br&gt;ВСЕ ПОТОКИ ДАННЫХ:&lt;br&gt;• Соответствуют принципу минимизации данных&lt;br&gt;• Имеют четкое правовое основание&lt;br&gt;• Логируются для аудита&lt;br&gt;• Защищены шифрованием в движении&lt;br&gt;• Контролируются системой согласий" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#9E9E9E;fontColor=#424242;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1260" width="450" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-metrics" value="KPI ПРИВАТНОСТИ:&lt;br&gt;&lt;br&gt;📊 Privacy Score - Общий индекс приватности системы (0-100)&lt;br&gt;🎯 Consent Coverage - % данных с активными согласиями (цель: 100%)&lt;br&gt;⏱️ Rights Request SLA - Время исполнения запросов субъектов (&lt;30 дней)&lt;br&gt;🔍 Data Minimization Ratio - Соотношение собираемых/используемых данных&lt;br&gt;🛡️ Anonymization Accuracy - Качество методов обезличивания (k≥5)&lt;br&gt;📈 Privacy Budget Utilization - Использование бюджета дифф. приватности&lt;br&gt;🚨 Privacy Incidents - Количество инцидентов приватности (цель: 0)&lt;br&gt;👥 User Trust Score - Индекс доверия пользователей системе" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#D32F2F;fontColor=#B71C1C;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="520" y="1260" width="450" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="implementation-phases" value="ФАЗЫ ВНЕДРЕНИЯ:&lt;br&gt;&lt;br&gt;📅 Фаза 1 (1-3 мес): Privacy Management Center + базовые контроли&lt;br&gt;📅 Фаза 2 (4-6 мес): Privacy-Preserving Analytics + Data Minimization&lt;br&gt;📅 Фаза 3 (7-9 мес): External Integrations + Advanced Anonymization&lt;br&gt;📅 Фаза 4 (10-12 мес): AI-powered Privacy + Full Automation&lt;br&gt;&lt;br&gt;КРИТЕРИИ ГОТОВНОСТИ:&lt;br&gt;✅ 100% процессов соответствуют Privacy by Design&lt;br&gt;✅ Автоматизированное исполнение прав субъектов данных&lt;br&gt;✅ Zero Trust архитектура для доступа к данным&lt;br&gt;✅ Real-time мониторинг приватности" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#3F51B5;fontColor=#1A237E;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="990" y="1260" width="450" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-mitigation" value="СНИЖЕНИЕ РИСКОВ ПРИВАТНОСТИ:&lt;br&gt;&lt;br&gt;🔴 КРИТИЧЕСКИЕ РИСКИ → 🟢 МИНИМАЛЬНЫЕ:&lt;br&gt;• Утечка ПДн: автоматическое шифрование и минимизация&lt;br&gt;• Неконтролируемый доступ: RBAC + ABAC с принципом минимальных привилегий&lt;br&gt;• Нарушение согласий: автоматизированное управление consent&lt;br&gt;• Невыполнение прав субъектов: автоматическое исполнение запросов&lt;br&gt;&lt;br&gt;🟠 ВЫСОКИЕ РИСКИ → 🟡 КОНТРОЛИРУЕМЫЕ:&lt;br&gt;• Реидентификация: k-anonymity, differential privacy&lt;br&gt;• Нецелевое использование: purpose limitation enforcement&lt;br&gt;• Избыточное хранение: автоматическое управление lifecycle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FFA000;fontColor=#FF6F00;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="1260" width="450" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="innovation-opportunities" value="ИННОВАЦИОННЫЕ ВОЗМОЖНОСТИ:&lt;br&gt;&lt;br&gt;🚀 НОВЫЕ ПРОДУКТЫ И СЕРВИСЫ:&lt;br&gt;• Privacy-as-a-Service для других медучреждений&lt;br&gt;• Синтетические медицинские данные для исследований&lt;br&gt;• Федеративное обучение для межклинических исследований&lt;br&gt;• Дифференциально приватная медицинская аналитика&lt;br&gt;&lt;br&gt;🎯 МОНЕТИЗАЦИЯ БЕЗ КОМПРОМЕТАЦИИ ПРИВАТНОСТИ:&lt;br&gt;• Продажа агрегированной медицинской статистики&lt;br&gt;• Лицензирование Privacy-Preserving технологий&lt;br&gt;• Консалтинг по внедрению Privacy by Design&lt;br&gt;• Платформа для приватных медицинских исследований" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#9C27B0;fontColor=#4A148C;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1490" width="600" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="success-metrics" value="МЕТРИКИ УСПЕХА ПРОЕКТА:&lt;br&gt;&lt;br&gt;🎯 КОЛИЧЕСТВЕННЫЕ ПОКАЗАТЕЛИ:&lt;br&gt;• 100% данных с активной классификацией и тегированием&lt;br&gt;• 0 инцидентов утечки персональных данных&lt;br&gt;• &lt;5 мин время отклика на запросы по правам субъектов&lt;br&gt;• 95%+ точность автоматической анонимизации&lt;br&gt;• 99.9% доступность Privacy Management Center&lt;br&gt;&lt;br&gt;🏆 КАЧЕСТВЕННЫЕ ДОСТИЖЕНИЯ:&lt;br&gt;• Сертификация ISO 27001 и ISO 27799&lt;br&gt;• Положительная оценка Роскомнадзора&lt;br&gt;• Лидерство на рынке по Privacy practices&lt;br&gt;• Готовность к международной экспансии" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2F1;strokeColor=#00695C;fontColor=#004D40;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="700" y="1490" width="500" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="future-roadmap" value="БУДУЩЕЕ РАЗВИТИЕ (2-5 ЛЕТ):&lt;br&gt;&lt;br&gt;🔮 ТЕХНОЛОГИЧЕСКИЕ ИННОВАЦИИ:&lt;br&gt;• Квантово-устойчивое шифрование для долгосрочной защиты&lt;br&gt;• Блокчейн для неизменяемых audit trail&lt;br&gt;• AI-powered Privacy Agents для автоматического управления&lt;br&gt;• Decentralized Identity для самосуверенной идентичности&lt;br&gt;&lt;br&gt;🌐 МАСШТАБИРОВАНИЕ:&lt;br&gt;• Федерация клиник с общими privacy стандартами&lt;br&gt;• Международная сеть Privacy-compliant медучреждений&lt;br&gt;• Открытые стандарты для Privacy by Design в здравоохранении&lt;br&gt;• Экосистема Privacy-First медицинских приложений" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F57F17;fontColor=#F57F17;fontSize=11;fontStyle=1;align=left;verticalAlign=top;spacingLeft=6;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="1490" width="520" height="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
